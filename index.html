@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>What's For Dinner</title>
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="css/bootstrap-reboot.min.css" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/index.css" />
+    <link rel="stylesheet" href="css/media.css" />
+  </head>
+  <body class="bg-theme">
+    <nav class="navbar navbar-expand-md p-0 bg-white">
+      <div class="container-fluid container-xl maxw-1232 p-0 px-md-3 py-md-2">
+        <div
+          class="d-flex align-items-center justify-content-between w-100 border-bottom-1 p-3 px-4 p-md-0"
+        >
+          <div
+            class="navbar-brand fw-bolder fs-6 fs-lg-20 d-flex gap-3 align-items-center"
+          >
+            <div
+              class="d-flex justify-content-center align-items-center nav-icon rounded-circle"
+            >
+              <i class="fa-solid fa-utensils"></i>
+            </div>
+            <div class="d-flex flex-column gap-1">
+              <h1 class="text-dark-default fonts-18 fonts-md-24 fw-bold m-0">
+                What's For Dinner
+              </h1>
+              <p class="text-gray-light fw-normal fonts-12 fonts-md-14 m-0">
+                Your daily meal inspiration
+              </p>
+            </div>
+          </div>
+          <button
+            class="navbar-toggler px-0"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <i class="fa-solid fa-bars text-gray-dark fonts-24"></i>
+          </button>
+        </div>
+        <div
+          class="collapse navbar-collapse fw-normal p-3 px-0 ms-4 p-md-0"
+          id="navbarSupportedContent"
+        >
+          <div
+            class="navbar-nav d-flex gap-4 gap-md-2 flex-column flex-md-row align-items-md-center fonts-md-20 navbar-collabse-border justify-content-md-end"
+          >
+            <a class="hover-theme w-fit text-gray-dark">
+              <i class="fa-solid fa-bookmark me-2"></i>
+              <span class="d-md-none">Saved Recipes</span>
+            </a>
+            <a class="hover-theme w-fit text-gray-dark">
+              <i class="fa-solid fa-clock-rotate-left me-2"></i>
+              <span class="d-md-none">Recent</span>
+            </a>
+            <a class="hover-theme w-fit text-gray-dark">
+              <i class="fa-solid fa-gear me-2"></i>
+              <span class="d-md-none">Settings</span>
+            </a>
+            <a class="hover-theme w-fit text-gray-dark">
+              <div class="profile-container me-2 d-inline-block">
+                <img class="rounded-circle" src="images/avatar-1.jpg" alt="" />
+              </div>
+              <span class="d-md-none">Recent</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <main>
+      <section class="p-4">
+        <div class="container-fluid container-xl maxw-1232 p-0 px-xl-3 py-xl-2">
+          <div
+            class="bg-white rounded-20 shadow-lg p-0 d-flex flex-column flex-lg-row h-lg-750 overflow-hidden"
+          >
+            <div class="recipe-img-container">
+              <img id="recipeImage" src="images/Lasagna-Bolognese.avif" alt="" />
+              <div
+                class="recipe-rate bg-white rounded-pill d-flex gap-2 align-items-center line-10"
+              >
+                <i
+                  class="fa-solid fa-star text-warning fonts-12 fonts-md-16"
+                ></i>
+                <span id="recipeRate" class="fw-600 text-dark-default fonts-12 fonts-md-16"
+                  >4.9</span
+                >
+                <span id="recipeReviews" class="fw-600 text-gray-light fonts-12 fonts-md-14"
+                  >(418 reviews)</span
+                >
+              </div>
+              <div class="recipe-time d-flex justify-content-around gap-2">
+                <div
+                  class="d-flex flex-column align-items-center line-10 justify-content-center gap-1"
+                >
+                  <i class="fa-solid fa-clock text-theme fonts-md-24"></i>
+                  <span class="text-gray-light fonts-12 fonts-md-14 fw-normal"
+                    >Prep Time</span
+                  >
+                  <span id="prepTime" class="fw-bold fonts-14 fonts-md-16">10 min</span>
+                </div>
+                <div
+                  class="d-flex flex-column align-items-center line-10 justify-content-center gap-1"
+                >
+                  <i
+                    class="fa-solid fa-fire-burner text-danger fonts-md-24"
+                  ></i>
+                  <span class="text-gray-light fonts-12 fonts-md-14 fw-normal"
+                    >Cook Time</span
+                  >
+                  <span id="cookTime" class="fw-bold fonts-14 fonts-md-16">15 min</span>
+                </div>
+                <div
+                  class="d-flex flex-column align-items-center line-10 justify-content-center gap-1"
+                >
+                  <i class="fa-solid fa-users text-primary fonts-md-24"></i>
+                  <span class="text-gray-light fonts-12 fw-normal fonts-md-14"
+                    >Servings</span
+                  >
+                  <span id="servingsCount" class="fw-bold fonts-14 fonts-md-16">2 people</span>
+                </div>
+              </div>
+            </div>
+            <div class="p-3 p-md-5 overflow-y-scroll w-lg-60">
+              <div
+                class="d-flex flex-column flex-md-row align-content-md-center justify-content-md-between gap-3"
+              >
+                <div
+                  class="d-flex align-items-center justify-content-end gap-2 order-md-1"
+                >
+                  <button
+                    class="bg-save-share rounded-10 border-0 save-btn-hover"
+                  >
+                    <i class="fa-solid text-theme fa-bookmark"></i>
+                  </button>
+                  <button
+                    class="bg-save-share rounded-10 border-0 save-btn-hover"
+                  >
+                    <i class="fa-solid text-theme fa-share-nodes"></i>
+                  </button>
+                </div>
+                <div class="d-flex flex-column gap-2">
+                  <div class="d-flex gap-2 flex-wrap">
+                    <div id="badge1" class="rounded-pill badge badge-green">Easy</div>
+                    <div id="badge2" class="rounded-pill badge badge-primary">Seafood</div>
+                  </div>
+                  <h2 id="recipeTitle" class="fw-bolder text-dark-default m-0 fonts-md-36">
+                    Chicken Stir-Fry
+                  </h2>
+                  <p
+                    id="recipeDesc"
+                    class="fw-normal fonts-14 fonts-md-16 text-gray-light line-12 m-0"
+                  >
+                    Quick and healthy stir-fry with colorful vegetables
+                  </p>
+                </div>
+              </div>
+              <div id="timeAlert" class="much-time-alert">
+                <div class="alert-card">
+                  <div class="alert-icon">
+                    <i class="fa-solid fa-triangle-exclamation fonts-md-18"></i>
+                  </div>
+                  <div class="alert-copy">
+                    <span class="alert-title fonts-14 fonts-md-16 fw-600"
+                      >Extended Preparation Time</span
+                    >
+                    <p class="alert-text fonts-12 fonts-md-14 m-0">
+                      This recipe requires more than 45 minutes to prepare. Plan
+                      accordingly!
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div>
+                <ul class="nav nav-pills" id="pills-tab" role="tablist">
+                  <li class="nav-item" role="presentation">
+                    <button
+                      class="nav-link fonts-md-16 active"
+                      id="pills-ingredients-tab"
+                      data-bs-toggle="pill"
+                      data-bs-target="#pills-ingredients"
+                      type="button"
+                      role="tab"
+                      aria-controls="pills-ingredients"
+                      aria-selected="true"
+                    >
+                      <i class="fa-solid fa-list-check"></i>
+                      <span>Ingredients</span>
+                    </button>
+                  </li>
+                  <li class="nav-item" role="presentation">
+                    <button
+                      class="nav-link fonts-md-16"
+                      id="pills-instructions-tab"
+                      data-bs-toggle="pill"
+                      data-bs-target="#pills-instructions"
+                      type="button"
+                      role="tab"
+                      aria-controls="pills-instructions"
+                      aria-selected="false"
+                    >
+                      <i class="fa-solid fa-book-open"></i>
+                      <span>Instructions</span>
+                    </button>
+                  </li>
+                  <li class="nav-item" role="presentation">
+                    <button
+                      class="nav-link fonts-md-16"
+                      id="pills-nutrition-tab"
+                      data-bs-toggle="pill"
+                      data-bs-target="#pills-nutrition"
+                      type="button"
+                      role="tab"
+                      aria-controls="pills-nutrition"
+                      aria-selected="false"
+                    >
+                      <i class="fa-solid fa-chart-pie"></i>
+                      <span>Nutrition</span>
+                    </button>
+                  </li>
+                  <li class="nav-item" role="presentation">
+                    <button
+                      class="nav-link fonts-md-16"
+                      id="pills-tips-tab"
+                      data-bs-toggle="pill"
+                      data-bs-target="#pills-tips"
+                      type="button"
+                      role="tab"
+                      aria-controls="pills-tips"
+                      aria-selected="false"
+                    >
+                      <i class="fa-solid fa-lightbulb"></i>
+                      <span>Chef's Tips</span>
+                    </button>
+                  </li>
+                </ul>
+                <div
+                  class="tab-content overflow-y-scroll h-350"
+                  id="pills-tabContent"
+                >
+                  <div
+                    class="tab-pane fade show active"
+                    id="pills-ingredients"
+                    role="tabpanel"
+                    aria-labelledby="pills-ingredients-tab"
+                  >
+                    <div class="bg-theme rounded-20 p-3">
+                      <ul id="ingredientsList" class="d-flex flex-column gap-3 p-0 m-0">
+                        <li class="d-flex align-items-center gap-3">
+                          <span
+                            class="rounded-circle bg-theme-orange text-white w-h-circle-24 fw-bold fonts-12"
+                            >1</span
+                          >
+                          <p class="m-0 fw-normal">200g rice noodles</p>
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                  <div
+                    class="tab-pane fade"
+                    id="pills-instructions"
+                    role="tabpanel"
+                    aria-labelledby="pills-instructions-tab"
+                  >
+                    <ul id="instructionsList" class="d-flex flex-column gap-4 p-0 m-0">
+                      <li class="d-flex align-items-center gap-3">
+                        <span
+                          class="bg-theme-orange text-white instructions-list fw-bold fonts-20"
+                          >1</span
+                        >
+                        <p class="m-0 fw-normal">200g rice noodles</p>
+                      </li>
+                    </ul>
+                  </div>
+                  <div
+                    class="tab-pane fade"
+                    id="pills-nutrition"
+                    role="tabpanel"
+                    aria-labelledby="pills-nutrition-tab"
+                  >
+                    <div class="d-flex flex-wrap gap-3 flex-column flex-md-row">
+                      <div
+                        class="nutrition d-flex align-items-center justify-content-between"
+                      >
+                        <div class="d-flex align-items-center gap-2">
+                          <div
+                            class="calories-color nutrition-icon d-flex align-items-center justify-content-center"
+                          >
+                            <i class="fa-solid fa-fire fonts-14"></i>
+                          </div>
+                          <span class="fw-600 fonts-12 text-gray-dark"
+                            >Calories</span
+                          >
+                        </div>
+                        <span id="caloriesValue" class="fw-bolder">200 kcal</span>
+                      </div>
+
+                      <div
+                        class="nutrition d-flex align-items-center justify-content-between"
+                      >
+                        <div class="d-flex align-items-center gap-2">
+                          <div
+                            class="protein-color nutrition-icon d-flex align-items-center justify-content-center"
+                          >
+                            <i class="fa-solid fa-fire fonts-14"></i>
+                          </div>
+                          <span class="fw-600 fonts-12 text-gray-dark"
+                            >Protein</span
+                          >
+                        </div>
+                        <span id="proteinValue" class="fw-bolder">38g</span>
+                      </div>
+                      <div
+                        class="nutrition d-flex align-items-center justify-content-between"
+                      >
+                        <div class="d-flex align-items-center gap-2">
+                          <div
+                            class="Carbohydrates-color nutrition-icon d-flex align-items-center justify-content-center"
+                          >
+                            <i class="fa-solid fa-wheat-awn fonts-14"></i>
+                          </div>
+                          <span class="fw-600 fonts-12 text-gray-dark"
+                            >Carbohydrates</span
+                          >
+                        </div>
+                        <span id="carbsValue" class="fw-bolder">48g</span>
+                      </div>
+
+                      <div
+                        class="nutrition d-flex align-items-center justify-content-between"
+                      >
+                        <div class="d-flex align-items-center gap-2">
+                          <div
+                            class="Fat-color nutrition-icon d-flex align-items-center justify-content-center"
+                          >
+                            <i class="fa-solid fa-droplet fonts-14"></i>
+                          </div>
+                          <span class="fw-600 fonts-12 text-gray-dark"
+                            >Fat</span
+                          >
+                        </div>
+                        <span id="fatValue" class="fw-bolder">22g</span>
+                      </div>
+
+                      <div
+                        class="nutrition d-flex align-items-center justify-content-between"
+                      >
+                        <div class="d-flex align-items-center gap-2">
+                          <div
+                            class="Fiber-color nutrition-icon d-flex align-items-center justify-content-center"
+                          >
+                            <i class="fa-solid fa-seedling fonts-14"></i>
+                          </div>
+                          <span class="fw-600 fonts-12 text-gray-dark"
+                            >Fiber</span
+                          >
+                        </div>
+                        <span id="fiberValue" class="fw-bolder">22g</span>
+                      </div>
+
+                      <div
+                        class="nutrition d-flex align-items-center justify-content-between"
+                      >
+                        <div class="d-flex align-items-center gap-2">
+                          <div
+                            class="Sodium-color nutrition-icon d-flex align-items-center justify-content-center"
+                          >
+                            <i class="fa-solid fa-cube fonts-14"></i>
+                          </div>
+                          <span class="fw-600 fonts-12 text-gray-dark"
+                            >Sodium</span
+                          >
+                        </div>
+                        <span id="sodiumValue" class="fw-bolder">22g</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    class="tab-pane fade"
+                    id="pills-tips"
+                    role="tabpanel"
+                    aria-labelledby="pills-tips-tab"
+                  >
+                    <div id="tipsList" class="d-flex flex-column gap-3">
+                      <div class="tip-card d-flex align-items-center gap-3">
+                        <div class="tip-icon">
+                          <i class="fa-solid fa-check fonts-md-16 fonts-10"></i>
+                        </div>
+                        <p class="tip-text">
+                          Use ripe, in-season tomatoes for best flavor
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="mt-2 pt-2 border-top-1">
+                <button
+                  id="refreshBtn"
+                  class="refresh-btn d-flex align-items-center gap-2 mt-3 fonts-md-16"
+                >
+                  <i class="fa-solid fa-rotate"></i>
+                  <span>Try Another Recipe</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/index.js"></script>
+  </body>
+</html>

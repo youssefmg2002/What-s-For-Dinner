@@ -1,0 +1,147 @@
+/* ============ md ================ */
+@media screen and (min-width: 768px) {
+  .fonts-md-20 {
+    font-size: 20px !important;
+  }
+  .fonts-md-12 {
+    font-size: 12px !important;
+  }
+  .fonts-md-14 {
+    font-size: 14px !important;
+  }
+  .fonts-md-16 {
+    font-size: 16px !important;
+  }
+  .fonts-md-18 {
+    font-size: 18px !important;
+  }
+  .fonts-md-22 {
+    font-size: 22px !important;
+  }
+  .fonts-md-24 {
+    font-size: 24px !important;
+  }
+  .fonts-md-30 {
+    font-size: 30px !important;
+  }
+  .fonts-md-32 {
+    font-size: 32px !important;
+  }
+  .fonts-md-34 {
+    font-size: 34px !important;
+  }
+  .fonts-md-36 {
+    font-size: 36px !important;
+  }
+  .fonts-md-38 {
+    font-size: 38px !important;
+  }
+  .fonts-md-40 {
+    font-size: 40px !important;
+  }
+  .fonts-md-48 {
+    font-size: 48px !important;
+  }
+  .fonts-md-56 {
+    font-size: 56px !important;
+  }
+  .fonts-md-64 {
+    font-size: 64px !important;
+  }
+  .fonts-md-72 {
+    font-size: 72px !important;
+  }
+  .fonts-md-80 {
+    font-size: 80px !important;
+  }
+  .fonts-md-88 {
+    font-size: 88px !important;
+  }
+  .fonts-md-96 {
+    font-size: 96px !important;
+  }
+  .navbar-collapse {
+    border-top: 0;
+  }
+  .profile-container {
+    width: 2.5rem;
+    height: 2.5rem;
+  }
+  .recipe-time {
+    padding: 2rem;
+  }
+  .nutrition {
+    width: calc(50% - 0.75rem);
+  }
+  .refresh-btn {
+    padding: 0.75rem 1.25rem;
+  }
+}
+/* ============ l ================ */
+@media screen and (min-width: 992px) {
+  .fonts-lg-20 {
+    font-size: 20px !important;
+  }
+  .fonts-lg-12 {
+    font-size: 12px !important;
+  }
+  .fonts-lg-14 {
+    font-size: 14px !important;
+  }
+  .fonts-lg-16 {
+    font-size: 16px !important;
+  }
+  .fonts-lg-18 {
+    font-size: 18px !important;
+  }
+  .fonts-lg-22 {
+    font-size: 22px !important;
+  }
+  .fonts-lg-32 {
+    font-size: 32px !important;
+  }
+  .fonts-lg-48 {
+    font-size: 48px !important;
+  }
+  .fonts-lg-56 {
+    font-size: 56px !important;
+  }
+  .fonts-lg-64 {
+    font-size: 64px !important;
+  }
+  .fonts-lg-72 {
+    font-size: 72px !important;
+  }
+  .fonts-lg-80 {
+    font-size: 80px !important;
+  }
+  .fonts-lg-88 {
+    font-size: 88px !important;
+  }
+  .fonts-lg-96 {
+    font-size: 96px !important;
+  }
+  .recipe-img-container {
+    width: 40%;
+    height: 100%;
+    /* border radius in top and bottom left only */
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+    border-top-right-radius: 0;
+  }
+  .recipe-img-container img {
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+    border-top-right-radius: 0;
+  }
+  .h-lg-750 {
+    height: 750px !important;
+  }
+  .w-lg-60 {
+    width: 60%;
+  }
+}
+
+/* ============ xl ================ */
+@media screen and (min-width: 1280px) {
+}
